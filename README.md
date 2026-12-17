@@ -8,8 +8,11 @@ Built by a 3-person team at Dokuz Eylül University (Computer Engineering).
   <tr>
     <td align="center"><img src="docs/screenshots/home.jpg" width="260" alt="Home screen" /><br /><sub><b>Home</b></sub></td>
     <td align="center"><img src="docs/screenshots/result.jpg" width="260" alt="Detection result" /><br /><sub><b>Detection result</b></sub></td>
+    <td align="center"><img src="docs/demo.gif" width="260" alt="Demo: pick a gallery photo, on-device detection, composting advice" /><br /><sub><b>Demo</b></sub></td>
   </tr>
 </table>
+
+The demo picks a gallery photo, runs the YOLO11m model on the device (TFLite) and shows composting advice. It was recorded on an Android emulator with no Gemini key, so the advice comes from the bundled offline guide ("Çevrimdışı mod").
 
 ## How It Works
 
